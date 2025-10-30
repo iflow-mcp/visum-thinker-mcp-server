@@ -1,5 +1,5 @@
 {
-  "name": "visum-thinker-mcp-server",
+  "name": "@iflow-mcp/visum-thinker-mcp-server",
   "version": "1.0.0",
   "description": "Visum Thinker - MCP server for sequential thinking and PDF analysis",
   "type": "module",
